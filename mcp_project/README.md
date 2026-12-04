@@ -1,0 +1,1 @@
+This project builds and audits a Model Context Protocol (MCP) server using simulated network services and a local vulnerability knowledge base. It compares two vulnerability lookup tools and introduces a custom security policy tool. The project also examines how incomplete or vague knowledge can affect the accuracy of tool responses.
