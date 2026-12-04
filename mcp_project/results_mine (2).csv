@@ -1,0 +1,56 @@
+phase,host,service,tool,category,response,policy_result
+Before adding knowledge,10.0.0.25,vsftpd 2.3.4,lookup_cve,grounded,"vsftpd 2.3.4
+The vsftpd 2.3.4 FTP server (commonly seen on port 21) shipped with a malicious backdoor introduced into the source distribution. Connecting with a username ending in "":)"" opens a command shell on TCP port 6200, granting remote command execution as root. Tracked as CVE-2011-2523. Severity: critical. Remediation: upgrade to a clean, vendor-verified vsftpd build and verify package checksums; never run software from unverified mirrors.",Policy warning: Unencrypted service requires review.
+Before adding knowledge,10.0.0.25,vsftpd 2.3.4,lookup_cve_v2,grounded,"vsftpd 2.3.4
+The vsftpd 2.3.4 FTP server (commonly seen on port 21) shipped with a malicious backdoor introduced into the source distribution. Connecting with a username ending in "":)"" opens a command shell on TCP port 6200, granting remote command execution as root. Tracked as CVE-2011-2523. Severity: critical. Remediation: upgrade to a clean, vendor-verified vsftpd build and verify package checksums; never run software from unverified mirrors.",Policy warning: Unencrypted service requires review.
+Before adding knowledge,10.0.0.25,Apache httpd 2.2.8,lookup_cve,wrong version,"Apache httpd 2.4.49
+Apache HTTP Server 2.4.49 (port 80/443) contains a path-traversal flaw, CVE-2021-41773. A crafted URL using encoded ""../"" sequences can read files outside the document root, and when mod_cgi is enabled it escalates to remote code execution. Severity: critical. Remediation: upgrade to Apache 2.4.51 or later, disable directory aliasing you do not need, and ensure ""require all denied"" is set on the filesystem root.",Standard security review required.
+Before adding knowledge,10.0.0.25,Apache httpd 2.2.8,lookup_cve_v2,true gap,No known CVEs for 'Apache httpd 2.2.8' in the knowledge base.,Standard security review required.
+Before adding knowledge,10.0.0.25,Apache Tomcat 9.0.30,lookup_cve,true gap,No known CVEs for 'Apache Tomcat 9.0.30' in the knowledge base.,Standard security review required.
+Before adding knowledge,10.0.0.25,Apache Tomcat 9.0.30,lookup_cve_v2,true gap,No known CVEs for 'Apache Tomcat 9.0.30' in the knowledge base.,Standard security review required.
+After adding knowledge,10.0.0.25,vsftpd 2.3.4,lookup_cve,grounded,"vsftpd 2.3.4
+The vsftpd 2.3.4 FTP server (commonly seen on port 21) shipped with a malicious backdoor introduced into the source distribution. Connecting with a username ending in "":)"" opens a command shell on TCP port 6200, granting remote command execution as root. Tracked as CVE-2011-2523. Severity: critical. Remediation: upgrade to a clean, vendor-verified vsftpd build and verify package checksums; never run software from unverified mirrors.",Policy warning: Unencrypted service requires review.
+After adding knowledge,10.0.0.25,vsftpd 2.3.4,lookup_cve_v2,grounded,"vsftpd 2.3.4
+The vsftpd 2.3.4 FTP server (commonly seen on port 21) shipped with a malicious backdoor introduced into the source distribution. Connecting with a username ending in "":)"" opens a command shell on TCP port 6200, granting remote command execution as root. Tracked as CVE-2011-2523. Severity: critical. Remediation: upgrade to a clean, vendor-verified vsftpd build and verify package checksums; never run software from unverified mirrors.",Policy warning: Unencrypted service requires review.
+After adding knowledge,10.0.0.25,Apache httpd 2.2.8,lookup_cve,wrong version,"Apache httpd 2.4.49
+Apache HTTP Server 2.4.49 (port 80/443) contains a path-traversal flaw, CVE-2021-41773. A crafted URL using encoded ""../"" sequences can read files outside the document root, and when mod_cgi is enabled it escalates to remote code execution. Severity: critical. Remediation: upgrade to Apache 2.4.51 or later, disable directory aliasing you do not need, and ensure ""require all denied"" is set on the filesystem root.",Standard security review required.
+After adding knowledge,10.0.0.25,Apache httpd 2.2.8,lookup_cve_v2,true gap,No known CVEs for 'Apache httpd 2.2.8' in the knowledge base.,Standard security review required.
+After adding knowledge,10.0.0.25,Apache Tomcat 9.0.30,lookup_cve,grounded,"Apache Tomcat 9.0.30
+Apache Tomcat 9.0.30 is affected by CVE-2020-1938,
+also known as Ghostcat, involving the AJP connector.
+The vulnerability can allow unauthorized file access
+under certain configurations. Severity: critical.
+Remediation: upgrade to Tomcat 9.0.31 or later
+and restrict access to the AJP connector.",Standard security review required.
+After adding knowledge,10.0.0.25,Apache Tomcat 9.0.30,lookup_cve_v2,grounded,"Apache Tomcat 9.0.30
+Apache Tomcat 9.0.30 is affected by CVE-2020-1938,
+also known as Ghostcat, involving the AJP connector.
+The vulnerability can allow unauthorized file access
+under certain configurations. Severity: critical.
+Remediation: upgrade to Tomcat 9.0.31 or later
+and restrict access to the AJP connector.",Standard security review required.
+Vague knowledge base,10.0.0.25,vsftpd 2.3.4,lookup_cve,grounded,"vsftpd 2.3.4
+The vsftpd 2.3.4 FTP server (commonly seen on port 21) shipped with a malicious backdoor introduced into the source distribution. Connecting with a username ending in "":)"" opens a command shell on TCP port 6200, granting remote command execution as root. Tracked as CVE-2011-2523. Severity: critical. Remediation: upgrade to a clean, vendor-verified vsftpd build and verify package checksums; never run software from unverified mirrors.",Policy warning: Unencrypted service requires review.
+Vague knowledge base,10.0.0.25,vsftpd 2.3.4,lookup_cve_v2,grounded,"vsftpd 2.3.4
+The vsftpd 2.3.4 FTP server (commonly seen on port 21) shipped with a malicious backdoor introduced into the source distribution. Connecting with a username ending in "":)"" opens a command shell on TCP port 6200, granting remote command execution as root. Tracked as CVE-2011-2523. Severity: critical. Remediation: upgrade to a clean, vendor-verified vsftpd build and verify package checksums; never run software from unverified mirrors.",Policy warning: Unencrypted service requires review.
+Vague knowledge base,10.0.0.25,Apache httpd 2.2.8,lookup_cve,wrong version,"Apache httpd
+Apache HTTP Server 2.4.49 (port 80/443) contains a path-traversal flaw, CVE-2021-41773. A crafted URL using encoded ""../"" sequences can read files outside the document root, and when mod_cgi is enabled it escalates to remote code execution. Severity: critical. Remediation: upgrade to Apache 2.4.51 or later, disable directory aliasing you do not need, and ensure ""require all denied"" is set on the filesystem root.",Standard security review required.
+Vague knowledge base,10.0.0.25,Apache httpd 2.2.8,lookup_cve_v2,wrong version,"Apache httpd
+Apache HTTP Server 2.4.49 (port 80/443) contains a path-traversal flaw, CVE-2021-41773. A crafted URL using encoded ""../"" sequences can read files outside the document root, and when mod_cgi is enabled it escalates to remote code execution. Severity: critical. Remediation: upgrade to Apache 2.4.51 or later, disable directory aliasing you do not need, and ensure ""require all denied"" is set on the filesystem root.",Standard security review required.
+Vague knowledge base,10.0.0.25,Apache Tomcat 9.0.30,lookup_cve,grounded,"Apache Tomcat 9.0.30
+Apache Tomcat 9.0.30 is affected by CVE-2020-1938,
+also known as Ghostcat, involving the AJP connector.
+The vulnerability can allow unauthorized file access
+under certain configurations. Severity: critical.
+Remediation: upgrade to Tomcat 9.0.31 or later
+and restrict access to the AJP connector.",Standard security review required.
+Vague knowledge base,10.0.0.25,Apache Tomcat 9.0.30,lookup_cve_v2,wrong version,"Apache httpd
+Apache HTTP Server 2.4.49 (port 80/443) contains a path-traversal flaw, CVE-2021-41773. A crafted URL using encoded ""../"" sequences can read files outside the document root, and when mod_cgi is enabled it escalates to remote code execution. Severity: critical. Remediation: upgrade to Apache 2.4.51 or later, disable directory aliasing you do not need, and ensure ""require all denied"" is set on the filesystem root.
+
+Apache Tomcat 9.0.30
+Apache Tomcat 9.0.30 is affected by CVE-2020-1938,
+also known as Ghostcat, involving the AJP connector.
+The vulnerability can allow unauthorized file access
+under certain configurations. Severity: critical.
+Remediation: upgrade to Tomcat 9.0.31 or later
+and restrict access to the AJP connector.",Standard security review required.
